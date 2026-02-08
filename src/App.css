@@ -1,0 +1,73 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  flex-flow: wrap;
+}
+
+header .scoreboard {
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 500;
+  padding-right: 1rem;
+}
+
+/* game-cards */
+section {
+  margin: 1rem;
+  margin-top: 2rem;
+}
+.instruction {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+}
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  /* border: 1px solid red; */
+}
+.game-card {
+  padding: 0.5rem;
+  padding-bottom: 1rem;
+  background-color: var(--card-default);
+  border-radius: 8px;
+  /* border: 1px solid green; */
+  transition: box-shadow 0.3s ease;
+}
+.game-card:hover {
+  box-shadow: 5px 5px 10px var(--card-hover), -5px -5px 10px var(--card-hover);
+}
+.game-card img {
+  width: 100%;
+  height: 90%;
+}
+.game-card h3 {
+  margin: 1rem 0;
+  text-align: center;
+  color: white;
+}
+
+section.won {
+  text-align: center;
+  margin-top: 5rem;
+}
+.won p {
+  font-size: xx-large;
+  margin-bottom: 1rem;
+}
+.won button {
+  padding: 0.5rem 1rem;
+  background: var(--card-default);
+  color: white;
+  font-size: 1rem;
+  border: 0;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.won button:hover {
+  background: var(--card-hover);
+}
