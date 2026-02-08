@@ -2,7 +2,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.5rem 1rem;
+  padding: 1rem;
   flex-flow: wrap;
 }
 
@@ -16,7 +16,6 @@ header .scoreboard {
 /* game-cards */
 section {
   margin: 1rem;
-  margin-top: 2rem;
 }
 .instruction {
   margin-bottom: 1.5rem;
@@ -28,6 +27,11 @@ section {
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 1.5rem;
   /* border: 1px solid red; */
+}
+@media screen and (width >= 1024px) {
+  .cards-container {
+    grid-template-columns: repeat(6, 1fr);
+  }
 }
 .game-card {
   padding: 0.5rem;
